@@ -22,7 +22,7 @@ All files must start with the following copyright statement:
   * Formatting can be tested form the root level by running `make lint`.
   * This check will happen automatically whenever you make a commit, provided you have installed the flake8 `pre-commit` by using the recommended `make install` recipe for installing PSyACC.
   * The `pre-commit` will also apply the [Black](https://black.readthedocs.io/en/stable/) formatter, so that the formatting is automatically made compliant. If Black needed to make changes then the commit will fail and you will need to rerun it on the formatted changes.
-  * There are a small number of exceptions for linting, for which it is permissible to use the special comment `# noqa`. (See [`psyacc/__init__.py`](../blob/psyacc/__init__.py), for example.)
+  * There are a small number of exceptions for linting, for which it is permissible to use the special comment `# noqa`. (See [`psyacc/__init__.py`](../blob/main/psyacc/__init__.py), for example.)
 
 ## Issues and pull requests
 
@@ -35,7 +35,7 @@ All files must start with the following copyright statement:
  3. Make changes locally, committing them as you go with meaningful commit messages, preferably prepended with the issue number, e.g., `#99: Add support for red balloons.".
  4. Run tests locally to check things are working as you expect (`make test`).
  5. Check that the code coverage hasn't been impacted (`make coverage`).
- 6. If this is your first contribution, be sure to add yourself to the [contributors list](../blob/CONTRIBUTORS.md) so that you get recognition for your work.
+ 6. If this is your first contribution, be sure to add yourself to the [contributors list](../blob/main/CONTRIBUTORS.md) so that you get recognition for your work.
  7. Once you are happy with your changes, push them to GitHub. For the branch name above, this could be done with `git push -u origin 99_red_balloons`.
  8. A URL suggestion should pop up, which you can use to open the PR. Alternatively, you can [do this manually](https://github.com/MetOffice/psyacc/compare).
  9. While creating the PR, start the main text box with `Closes #<issue number>.`, so that the issue will automatically get closed when the PR is merged. Fill the rest of the text box with useful information about your changes.
