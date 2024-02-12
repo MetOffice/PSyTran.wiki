@@ -7,8 +7,7 @@ and activate it
 ```
 source psyclone-venv/bin/activate
 ```
-You can check the Python version again as a sanity check (and `module unload scitools`
-if you wish).
+Having done so, you should be able to see `(psyclone-venv)` before your command prompt. This tells you that the environment is active.
 
 Next, clone both of the repositories:
 ```
