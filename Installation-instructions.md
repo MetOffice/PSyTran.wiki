@@ -1,8 +1,4 @@
-To install PSyACC, you will first need a Python virtual environment, with Python version
-at least 3.10. (On the Met Office VDI system, you can load an up-to-date Python version
-with `module load scitools`.) Check your Python version with `python3 --version`.
-
-Starting from the location where you want to install PSyACC and PSyclone (such as
+To install PSyACC, you will first need a Python virtual environment. Starting from the location where you want to install PSyACC and PSyclone (such as
 `${HOME}/software`), first create your virtual environment:
 ```
 python3 -m venv psyclone-venv
