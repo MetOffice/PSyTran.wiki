@@ -2,7 +2,9 @@
 
 ## General users
 
-There's nothing much to see here... yet!
+Useful resources for all users:
+* [Installation instructions](./Installation-instructions)
+* [PSyACC documentation](./PSyACC-documentation)
 
 ## Developers
 
