@@ -5,7 +5,7 @@
 Useful resources for all users:
 * [Installation instructions](./Installation-instructions)
 * [PSyACC documentation](./PSyACC-documentation)
-* [Resources on OpenACC GPU porting](https://metoffice.sharepoint.com/sites/MetOfficeSSECommunity/SitePages/GPU.aspx) (including instructions for running on Isambard's MACS and Phase-3 systems).
+* [Resources on OpenACC GPU porting](https://metoffice.sharepoint.com/sites/MetOfficeSSECommunity/SitePages/OpenACC-GPU-porting.aspx) (including instructions for running on Isambard's MACS and Phase-3 systems).
 
 ## Developers
 
