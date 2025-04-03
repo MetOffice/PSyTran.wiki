@@ -1,4 +1,4 @@
-To install PSyACC, you will first need a Python virtual environment. Starting from the location where you want to install PSyACC and PSyclone (such as
+To install PSyTran, you will first need a Python virtual environment. Starting from the location where you want to install PSyTran and PSyclone (such as
 `${HOME}/software`), first create your virtual environment:
 ```
 python3 -m venv psyclone-venv
@@ -12,9 +12,9 @@ Having done so, you should be able to see `(psyclone-venv)` before your command 
 Next, clone both of the repositories:
 ```
 git clone git@github.com:stfc/PSyclone.git
-git clone git@github.com:MetOffice/psyacc.git
+git clone git@github.com:MetOffice/psytran.git
 ```
-Note that you will need to use the SSH protocol because PSyACC is not publicly visible.
+Note that you will need to use the SSH protocol because PSyTran is not publicly visible.
 
 Install PSyclone either by following the instructions in that repository or simply with
 ```
@@ -24,10 +24,10 @@ python3 -m pip install -e .
 cd ..
 ```
 
-To install PSyACC, navigate to the repository and use the `make install` recipe:
+To install PSyTran, navigate to the repository and use the `make install` recipe:
 ```
-cd psyacc
+cd psytran
 make install
 ```
-This will install PSyACC's other requirements, the package itself, and set up
+This will install PSyTran's other requirements, the package itself, and set up
 [`pre-commit`](https://pre-commit.com) hooks for consistent formatting.
